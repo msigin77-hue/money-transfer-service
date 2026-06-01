@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  money-transfer-service:
+    build: .
+    container_name: money-transfer-service
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./logs:/app/logs
+    environment:
+      - TRANSFER_CONFIRMATION_CODE=0000
+      - TRANSFER_COMMISSION_RATE=0.01
+      - JAVA_OPTS=-Xmx512m
+    networks:
+      - transfer-network
+    restart: unless-stopped
+
+networks:
+  transfer-network:
+    driver: bridge

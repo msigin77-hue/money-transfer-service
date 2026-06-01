@@ -1,0 +1,9 @@
+[2026-05-29 13:19:35] Date: 2026-05-29, Time: 13:19:35, From: 123456******3456, To: 654321******4321, Amount: 50.00, Commission: 0.50, Result: PENDING, OperationId: c1e47048-1c04-41ba-a2f3-39efe650d3f2
+[2026-05-29 13:20:25] ERROR - OperationId: 550e8400-e29b-41d4-a716-446655440000, Message: Operation not found: 550e8400-e29b-41d4-a716-446655440000
+[2026-05-29 13:20:55] Date: 2026-05-29, Time: 13:20:55, From: 123456******3456, To: 654321******4321, Amount: 1.00, Commission: 0.01, Result: PENDING, OperationId: dc1bbdd1-5bbb-424f-91a7-fe983857f0d9
+[2026-05-29 13:23:46] Date: 2026-05-29, Time: 13:23:46, From: 111122******4444, To: 555566******8888, Amount: 10000.00, Commission: 100.00, Result: PENDING, OperationId: 568881e0-721e-48fd-876c-e85922d815f6
+[2026-05-29 13:23:59] ERROR - OperationId: TRANSFER_ERROR, Message: Card from not found: 9999999999999999
+[2026-05-29 13:24:20] ERROR - OperationId: TRANSFER_ERROR, Message: Invalid CVV code
+[2026-05-29 13:24:33] ERROR - OperationId: TRANSFER_ERROR, Message: Invalid card expiration date
+[2026-05-29 13:24:46] ERROR - OperationId: TRANSFER_ERROR, Message: Insufficient funds. Required: 2020.0000, Available: 1500.00
+[2026-05-29 13:24:56] ERROR - OperationId: 550e8400-e29b-41d4-a716-446655440000, Message: Operation not found: 550e8400-e29b-41d4-a716-446655440000
